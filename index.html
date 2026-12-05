@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b14">
+  <meta name="description" content="رسالة صغيرة لصديق غالي، من القلب للقلب.">
+  <title>ربنا يخليك ليا يا صاحبي ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="user-background.css">
+</head>
+<body>
+  <div class="scene" aria-hidden="true">
+    <div class="scene__stars"></div><div class="scene__glow"></div>
+    <div class="scene__horizon"></div>
+    <svg class="walkers" viewBox="0 0 480 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0 262 Q80 250 145 265T280 260T480 268V300H0Z" fill="#080a12"/>
+      <g fill="#080a12">
+        <circle cx="209" cy="113" r="19"/><path d="M192 138Q208 127 225 139L237 200L218 208L205 169L199 209L178 206L182 160Z"/><path d="M184 150L160 180L148 171L175 139ZM224 147L247 174L238 184L216 165Z"/><path d="M183 200L178 245L163 278L178 282L198 249L208 211ZM214 201L228 242L226 278L242 280L249 240L234 199Z"/>
+        <circle cx="274" cy="120" r="17"/><path d="M259 143Q273 135 290 144L299 198L281 205L270 170L266 207L248 202L250 158Z"/><path d="M257 151L236 176L227 167L249 143ZM291 149L310 174L302 184L285 165Z"/><path d="M252 198L247 239L236 274L250 279L267 244L275 207ZM281 199L294 238L294 275L309 276L314 237L299 198Z"/>
+      </g>
+    </svg>
+  </div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <header class="topbar">
+    <span class="topbar__mark" aria-hidden="true">✦</span>
+    <h1 id="fixed-title">ربنا يخليك ليا يا صاحبي <span>❤️</span></h1>
+    <button class="sound-button" id="sound-toggle" type="button" aria-label="تشغيل الموسيقى الهادئة" aria-pressed="false">
+      <span class="sound-button__icon" aria-hidden="true">♫</span><span class="sound-button__label">الموسيقى</span>
+      <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    </button>
+  </header>
+
+  <main id="experience" class="experience" data-stage="intro">
+    <section class="panel intro" id="intro-panel" aria-labelledby="intro-title">
+      <div class="eyebrow"><span></span> من القلب للقلب <span></span></div>
+      <h2 id="intro-title">في كلام كتير<br><em>نفسي أقولهولك...</em></h2>
+      <p class="intro__note">رسالة صغيرة لشخص مكانه كبير</p>
+      <button class="open-button" id="open-message" type="button"><span>افتح رسالتك</span><span class="heart">❤️</span><span class="open-button__arrow" aria-hidden="true">←</span></button>
+      <div class="intro__foot"><span class="intro__line"></span> خُد وقتك واقراها على مهلك <span class="intro__line"></span></div>
+    </section>
+
+    <section class="panel quotes" id="quotes-panel" aria-live="polite" aria-atomic="true" hidden>
+      <div class="step-label"><span class="step-label__dot"></span><span id="quote-count">رسالة من القلب</span></div>
+      <div class="quote-wrap"><span class="quote-mark" aria-hidden="true">“</span><p class="quote-text" id="quote-text"></p><span class="quote-mark quote-mark--end" aria-hidden="true">”</span></div>
+      <div class="progress" aria-hidden="true"><span id="progress-fill"></span></div>
+      <p class="quotes__hint">حكاية صاحبين... ولسه مكملة</p>
+    </section>
+
+    <section class="panel letter" id="letter-panel" hidden aria-labelledby="letter-heading">
+      <div class="step-label"><span class="step-label__dot"></span> منّي ليك</div>
+      <h2 class="letter__heading" id="letter-heading">في كلام يستاهل يتقال بهدوء</h2>
+      <div class="letter__body">
+        <p>عايز أقولك إنك من الناس اللي وجودها في الحياة بيعمل فرق كبير.</p>
+        <p>يمكن مش بعبر عن ده كتير، بس أنا فعلًا مقدّر وجودك، ومقدّر كل ذكرى وكل موقف وكل لحظة حلوة جمعتنا.</p>
+        <p>مش كل يوم الواحد بيقابل شخص يقدر يعتبره أخ مش مجرد صاحب.</p>
+        <p>نفسي أشوفك دايمًا ناجح، وتحقق كل اللي بتحلم بيه، وتوصل للمكان اللي تستحقه.</p>
+        <p>وأتمنى مهما الحياة شغلتنا، نفضل فاكرين الأيام الحلوة اللي جمعتنا، ونفضل بنفس المحبة والتقدير.</p>
+        <p>وفيه حاجة واحدة عايزك تبقى عارفها:</p>
+        <p class="letter__last">إنت مش مجرد شخص في حياتي، إنت من الناس اللي ليها مكانة خاصة عندي، ومهما قابلت ناس هتفضل ليك مكانتك.</p>
+      </div>
+      <button class="continue-button" id="to-ending" type="button">كمّل يا صاحبي <span aria-hidden="true">←</span></button>
+    </section>
+
+    <section class="panel ending" id="ending-panel" hidden aria-live="polite">
+      <div class="ending__halo" aria-hidden="true"></div>
+      <div class="step-label"><span class="step-label__dot"></span> للذكرى الحلوة دي</div>
+      <div class="ending__lines" id="ending-lines">
+        <p>مش مجرد صاحب <span>❤️</span></p>
+        <p>إنت أخويا اللي اختارتهولي الحياة.</p>
+        <p>بعض الأشخاص لا يتكررون، وإنت واحد منهم.</p>
+      </div>
+      <p class="ending__final">ربنا يخليك ليا يا صاحبي <span>❤️</span></p>
+      <button class="restart-button" id="restart" type="button">نعيشها من الأول <span aria-hidden="true">↺</span></button>
+    </section>
+  </main>
+  <footer class="signature"><span></span> صداقة من النوع اللي العمر ما يغيرها <span></span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
