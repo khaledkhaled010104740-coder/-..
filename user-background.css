@@ -1,0 +1,45 @@
+/* User-provided sunset photo */
+.scene {
+  background-image:
+    linear-gradient(180deg, rgba(5, 8, 15, .62), rgba(5, 8, 15, .33) 45%, rgba(5, 8, 15, .68)),
+    linear-gradient(90deg, rgba(5, 8, 15, .18), rgba(5, 8, 15, .28)),
+    url("./خلفيه.jpeg");
+  background-size: cover;
+  background-position: center 54%;
+}
+.scene__horizon,
+.walkers { display: none; }
+.topbar h1 {
+  font-size: clamp(25px, 3.5vw, 38px);
+  transform: translateY(7px);
+  text-shadow: 0 0 12px rgba(215, 173, 104, .55), 0 0 30px rgba(215, 173, 104, .35);
+}
+.eyebrow, .step-label { font-size: 14px; }
+.sound-button { font-size: 14px; }
+.intro h2 { font-size: clamp(44px, 7.4vw, 76px); }
+.intro__note { font-size: 17px; }
+.open-button { font-size: 18px; }
+.intro__foot { font-size: 13px; }
+.quote-text { font-size: clamp(33px, 4.8vw, 52px); }
+.quotes__hint { font-size: 13px; }
+.letter__heading { font-size: clamp(34px, 5.4vw, 48px); }
+.letter__body p { font-size: clamp(17px, 2.2vw, 21px); }
+.continue-button, .restart-button { font-size: 16px; }
+.ending__lines p { font-size: clamp(27px, 4vw, 40px); }
+.ending__final { font-size: clamp(38px, 7vw, 68px); }
+.signature { font-size: 12px; }
+@media (max-width: 600px) {
+  .scene { background-position: 48% center; }
+  .topbar h1 { font-size: clamp(20px, 5.6vw, 28px); transform: translateY(5px); }
+  .intro h2 { font-size: clamp(42px, 9vw, 54px); }
+  .intro__note { font-size: 15px; }
+  .open-button { font-size: 17px; }
+  .intro__foot { font-size: 11px; }
+  .quote-text { font-size: clamp(29px, 7.6vw, 40px); }
+  .quotes__hint { font-size: 12px; }
+  .letter__heading { font-size: clamp(31px, 7.2vw, 39px); }
+  .letter__body p { font-size: 16px; }
+  .ending__lines p { font-size: clamp(25px, 6.4vw, 33px); }
+  .ending__final { font-size: clamp(35px, 8vw, 48px); }
+  .signature { font-size: 10px; }
+}
